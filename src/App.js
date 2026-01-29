@@ -827,7 +827,7 @@ const ContactSection = () => {
                     <Phone size={20} />
                   </div>
                   <div>
-                    <p className="font-medium">+91 994 031 8771</p>
+                    <p className="font-medium">+91 994 402 3512</p>
                   </div>
                 </div>
                 <div className="flex items-center gap-4">
