@@ -805,7 +805,7 @@ const ContactSection = () => {
                     <p className="text-[#A1A1AA] text-sm">
                       No. 103, 1st Floor, Brigade Rubix,<br />
                       HiMI watch factory road, Yashwantpur,<br />
-                      Bangalore - 560013
+                      Bangalore,Karnataka - 560013
                     </p>
                   </div>
                 </div>
@@ -816,9 +816,9 @@ const ContactSection = () => {
                   <div>
                     <p className="font-medium mb-1">Chennai Office</p>
                     <p className="text-[#A1A1AA] text-sm">
-                      Greeta Tower, Industrial Estate,<br />
-                      Perungudi, OMR, Phase-I,<br />
-                      Chennai, Tamilnadu 600096
+                      No 51,1st Floor,Nawab Habibullah Nagar,<br />
+                      Mudichur Main Road, Chennai,<br />
+                      Tamilnadu - 600048
                     </p>
                   </div>
                 </div>
